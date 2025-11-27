@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak – SMA Putra Nirmala</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background-color: #eef3fb;
+        }
+
+        header {
+            background-color: #0b63e5;
+            color: white;
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .contact-box {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+            width: 100%;
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #0b63e5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="beranda.html">Beranda</a>
+            <a href="daftar_eskul.html">Daftar Eskul</a>
+            <a href="home.html">Home</a>
+            <a href="index.html">Login</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contact-box">
+            <h2>Hubungi Kami</h2>
+
+            <!-- Bisa isi form kontak di sini -->
+            <form action="kirim.php" method="POST">
+                <label>Nama:</label>
+                <input type="text" name="nama" style="width:100%; padding:10px; margin-top:10px;" required>
+
+                <label style="margin-top:20px;">Email:</label>
+                <input type="email" name="email" style="width:100%; padding:10px; margin-top:10px;" required>
+
+                <button type="submit" style="
+                    margin-top:20px;
+                    background:#0b63e5;
+                    border:none;
+                    color:white;
+                    padding:12px;
+                    width:100%;
+                    border-radius:8px;
+                    font-size:16px;
+                    cursor:pointer;">Kirim</button>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>

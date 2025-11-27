@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Ekstrakurikuler — SMA Putra Nirmala</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background-color: #eef3fb;
+        }
+
+        /* Bagian header */
+        header {
+            background-color: #0b63e5;
+            color: white;
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Konten utama */
+        main {
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .content-box {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+            max-width: 900px;
+            width: 100%;
+            padding: 30px;
+        }
+
+        h2 {
+            color: #0b63e5;
+            text-align: center;
+        }
+
+        /* Daftar ekstrakurikuler */
+        .eskul-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .eskul-item {
+            background-color: #f8f9ff;
+            border-radius: 10px;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .eskul-item:hover {
+            transform: scale(1.05);
+            background-color: #e9f0ff;
+        }
+
+        .eskul-item img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        /* Footer  */
+        /* SAMPAI SINI SAJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA */
+        footer {
+            background-color: #0b63e5;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigasi Utama -->
+    <header>
+        <nav>
+            <a href="beranda.html">Beranda</a>
+            <a href="daftar_eskul.html">Daftar Ekstrakurikuler</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- Konten Daftar Ekstrakurikuler -->
+    <main>
+        <div class="content-box">
+            <h2>Daftar Ekstrakurikuler</h2>
+            <div class="eskul-list">
+                <div class="eskul-item">
+                    <img src="https://smk5makassar.wordpress.com/wp-content/uploads/2016/03/basket.jpg" alt="Basket">
+                    <h3>Basket</h3>
+                    <p>Mengembangkan kerja sama tim dan sportivitas melalui olahraga bola basket.</p>
+                </div>
+                <div class="eskul-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx7PuGy5FrBEcS6hDilyXKswVF0XGTM_bdaueK3oS1C4TMqKLQ3ptB2RJC-Qr33iBxDxQ&usqp=CAU" alt="IT">
+                    <h3>IT (Teknologi Informasi)</h3>
+                    <p>Belajar coding, desain web, dan inovasi teknologi masa depan.</p>
+                </div>
+                <div class="eskul-item">
+                    <img src="https://hms-uns.com/assets/images/proker/jurnalistik12112018.jpg" alt="Jurnalistik">
+                    <h3>Jurnalistik</h3>
+                    <p>Melatih keterampilan menulis, wawancara, dan pembuatan majalah sekolah.</p>
+                </div>
+                <div class="eskul-item">
+                    <img src="https://lokerbumn.com/wp-content/uploads/2022/06/PT-Askara-Internal.jpg" alt="Askara">
+                    <h3>Askara</h3>
+                    <p>Ekstrakurikuler teater dan seni peran yang menumbuhkan kreativitas dan ekspresi diri.</p>
+                </div>
+                <div class="eskul-item">
+                    <img src="https://images.seeklogo.com/logo-png/23/1/gerakan-pramuka-logo-png_seeklogo-234983.png" alt="Askara">
+                    <h3>pramuka</h3>
+                    <p> melatih kepemimpinan, disiplin, kemandirian, dan kerja sama, serta menumbuhkan rasa cinta alam dan tanggung jawab. </p>
+                </div>
+                <div class="eskul-item">
+                    <img src="https://www.sman3nganjuk.sch.id/wp-content/uploads/2020/08/SENI-MUSIK.jpg" alt="Askara">
+                    <h3>band</h3>
+                    <p> Eskul band melatih kemampuan musik, disiplin, kerja sama tim, kreativitas, dan keterampilan fisik. </p>
+                </div>
+                <div class="eskul-item">
+                    <img src="https://media.istockphoto.com/id/1183198656/id/vektor/logo-fotografi-kamera-saku.jpg?s=170667a&w=0&k=20&c=PFyr046tl0Nx5zVFnf-h2zakibGQehp0kPTSBxtBGI0=" alt="Askara">
+                    <h3>fotografi</h3>
+                    <p> melatih untuk memiliki keterampilan dalam memotret, mulai dari teknik dasar (seperti ISO, aperture, shutter speed), komposisi, hingga penggunaan peralatan kamera. </p>
+                </div>
+                <div class="eskul-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgoTRDHvn3V55IGgu5nCyTQ3oXC-BlY3MHyA&s=" alt="tataboga">
+                    <h3>tataboga</h3>
+                    <p> melatih berbagai keterampilan, mulai dari teknik dasar memasak, membuat dan menyajikan makanan dan minuman dari berbagai daerah dan negara, hingga manajemen bisnis kuliner. 
+    </main>
